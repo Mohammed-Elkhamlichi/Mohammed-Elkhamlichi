@@ -14,13 +14,13 @@ I focus on exploring datasets, analyzing business performance, identifying trend
 
 ## 📊 Data Analytics Portfolio
 
-- **[RavenStack SaaS Analytics (SQL & Power BI)](https://github.com/Mohammed-Elkhamlichi/ravenstack-saas-analytics-sql-powerbi)** — *In Progress*  
+- **[RavenStack SaaS Analytics (PostgreSQL & Power BI)](https://github.com/Mohammed-Elkhamlichi/ravenstack-saas-analytics-sql-powerbi)** — *In Progress*  
   End-to-end B2B SaaS analytics project exploring customer acquisition, recurring revenue (MRR/ARR), subscription activity, product usage, and customer support using PostgreSQL and Power BI.
 
 - **[Contoso Retail Analytics (PostgreSQL)](https://github.com/Mohammed-Elkhamlichi/contoso-retail-analytics-sql)** — *Completed*  
   SQL analytics project examining retail revenue trends, product performance, and customer cohort retention using the Contoso 100K dataset.
 
-- **[Data Job Market Analytics (SQL)](https://github.com/Mohammed-Elkhamlichi/data-job-market-analytics-sql)** — *Completed*  
+- **[Data Job Market Analytics (PostgreSQL)](https://github.com/Mohammed-Elkhamlichi/job-market-analytics-sql)** — *Completed*  
   Analysis of Data Analyst job postings to identify top-paying roles, in-demand technical skills, and valuable skill combinations using PostgreSQL.
 
 ## 🌐 Connect with Me
