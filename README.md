@@ -9,8 +9,8 @@ I focus on exploring datasets, analyzing business performance, identifying trend
 ## 🛠️ Technical Skills
 
 - **SQL & Databases:** PostgreSQL, CTEs, Window Functions, Joins, Aggregations, Data Modeling
-- **BI & Spreadsheets:** Power BI (DAX, Interactive Dashboards, ODBC Integration), Microsoft Excel
-- **Programming:** Python (pandas, matplotlib), JavaScript
+- **BI & Spreadsheets:** Power BI, Microsoft Excel
+- **Programming:** Python, JavaScript
 
 ## 📊 Data Analytics Portfolio
 
