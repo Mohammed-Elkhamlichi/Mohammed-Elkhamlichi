@@ -1,6 +1,6 @@
 # Hi, I'm Mohammed 👋
 
-### Junior Data Analyst | SQL • Excel • Power BI • Python
+### Junior Data Analyst | SQL • Excel • Power BI
 
 I'm an Economics & Management graduate with a background in web development and databases, passionate about transforming raw data into meaningful insights that support data-driven business decisions.
 
