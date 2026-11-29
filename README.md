@@ -1,25 +1,29 @@
 # Hi, I'm Mohammed 👋
 
-### Junior Data Analyst | SQL • Excel • Power BI
+### Junior Data Analyst | SQL • Excel • Power BI • Python
 
-I'm an Economics graduate and former Full-Stack Web Developer transitioning into Data Analytics.
+I'm an Economics & Management graduate with a background in web development and databases, passionate about transforming raw data into meaningful insights that support data-driven business decisions.
 
-I'm developing practical skills in data analysis to turn raw data into meaningful insights that support business decisions.
+I focus on exploring datasets, analyzing business performance, identifying trends, and communicating actionable insights through SQL and data visualization.
 
-## 🛠️ Skills
+## 🛠️ Technical Skills
 
-- **SQL:** PostgreSQL, filtering, joins, aggregations
-- **Excel:** Currently learning data cleaning and analysis
-- **Power BI:** Currently learning dashboards and data visualization
-- **Programming:** Python, JavaScript
+- **SQL & Databases:** PostgreSQL, CTEs, Window Functions, Joins, Aggregations, Data Modeling
+- **BI & Spreadsheets:** Power BI (DAX, Interactive Dashboards, ODBC Integration), Microsoft Excel
+- **Programming:** Python (pandas, matplotlib), JavaScript
 
 ## 📊 Data Analytics Portfolio
 
-- **SQL Job Market Analysis:** Analyzing Data Analyst job postings using PostgreSQL.**[`(completed)`](https://github.com/Mohammed-Elkhamlichi/Job_Analysis_Project_With_SQL)**
-- **Excel Sales Analysis:** Coming soon.
-- **Power BI Dashboard:** Coming soon.
+- **[RavenStack SaaS Analytics (SQL & Power BI)](https://github.com/Mohammed-Elkhamlichi/ravenstack-saas-analytics-sql-powerbi)** — *In Progress*  
+  End-to-end B2B SaaS analytics project exploring customer acquisition, recurring revenue (MRR/ARR), subscription activity, product usage, and customer support using PostgreSQL and Power BI.
 
-## 🌐 Connect with me
+- **[Contoso Retail Analytics (PostgreSQL)](https://github.com/Mohammed-Elkhamlichi/contoso-retail-analytics-sql)** — *Completed*  
+  SQL analytics project examining retail revenue trends, product performance, and customer cohort retention using the Contoso 100K dataset.
+
+- **[Data Job Market Analytics (SQL)](https://github.com/Mohammed-Elkhamlichi/data-job-market-analytics-sql)** — *Completed*  
+  Analysis of Data Analyst job postings to identify top-paying roles, in-demand technical skills, and valuable skill combinations using PostgreSQL.
+
+## 🌐 Connect with Me
 
 - [LinkedIn](https://www.linkedin.com/in/mohammed-elkhamlichi)
 - [GitHub](https://github.com/Mohammed-Elkhamlichi)
